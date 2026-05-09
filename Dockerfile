@@ -16,7 +16,8 @@ ENV CONFIG_PATH=/app/config.json
 ENV HOST=0.0.0.0
 ENV PORT=8000
 
-RUN mkdir -p /data && chown appuser:appuser /data
+RUN mkdir -p /data && chown appuser:appuser /data \
+    && chown -R appuser:appuser /srv/app /app
 
 USER appuser
 

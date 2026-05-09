@@ -1,3 +1,7 @@
+# macOS / external volume junk (Docker xattr read fails on some filesystems)
+._*
+.DS_Store
+
 __pycache__
 *.pyc
 .pytest_cache
